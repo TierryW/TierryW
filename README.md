@@ -137,7 +137,7 @@ I'm continuously improving my skills in Python, SQL, data visualization, and pre
 
   **Tools:** Python, Pandas, NumPy, Scikit-learn, XGBoost and Power BI.
 
-  [View Project](YOUR_DROPOUT_REPOSITORY_LINK)
+  [View Repository](YOUR_DROPOUT_REPOSITORY_LINK)
 
 </details>
 
@@ -187,9 +187,11 @@ I'm continuously improving my skills in Python, SQL, data visualization, and pre
   - Hyperparameter Optimization
   - Cross-Validation and RMSLE Evaluation
 
+  [View Repository](https://github.com/TierryW/Kaggle)
+    
   [View Kaggle Profile](https://www.kaggle.com/tierrywillis)
 
-  [View Repository](https://github.com/TierryW/Kaggle)
+
 
 </details>
 
