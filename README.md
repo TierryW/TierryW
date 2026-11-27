@@ -159,6 +159,7 @@ I'm continuously improving my skills in Python, SQL, data visualization, and pre
   **Publication:** *Revista Brasileira do Desporto Eletrônico* (2025).
 
   [View Repository](https://github.com/TierryW/Projeto_Artigo_Cientifico)
+  
   [Read Scientific Article](https://rbderj.net/index.php/rbde/article/view/46)
 
 </details>
