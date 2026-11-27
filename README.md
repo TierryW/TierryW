@@ -137,7 +137,7 @@ I'm continuously improving my skills in Python, SQL, data visualization, and pre
 
   **Tools:** Python, Pandas, NumPy, Scikit-learn, XGBoost and Power BI.
 
-  [View Repository](YOUR_DROPOUT_REPOSITORY_LINK)
+  [View Repository](https://github.com/TierryW/Projeto_Risco_Evasao_Escolar)
 
 </details>
 
